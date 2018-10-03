@@ -1,6 +1,5 @@
 ### Group dropdown [tblGroup]
 * "All Groups"
 * "Ungrouped" ([Group_Type] == 0)?
-* ([Group_Type] == 6) for Procedures based on selected dept
-* ([Group_Type] == 9) for Diagnoses based on selected dept
-
+* ([Group_Type] == 6 AND [Subunit_ID] == @deptId) for Procedures
+* ([Group_Type] == 9 AND [Subunit_ID] == @deptId) for Diagnoses
