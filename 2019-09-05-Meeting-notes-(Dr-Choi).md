@@ -1,0 +1,3 @@
+We mainly discussed when Career Connection notifications should occur.  We decided that they should be sent quarterly (Nov 1, etc) and will give a status update of which requirements are delinquent as well as a summary of what requirements still need to be completed prior to their next promotion.  We will also check for changes in M-year status, and send a "please complete within four weeks" email if any requirements from previous yr have not been met.  Then, another email after those four weeks are up (content TBD).
+
+We briefly discussed reporting with Dr Choi asking for a report of "aggregate data".  The example he gave was being able to see how many people are delinquent, and by how much.
